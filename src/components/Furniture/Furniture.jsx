@@ -101,7 +101,7 @@ useEffect(() => {
         <Link  className="normal"  to="/furniture">/Furniture</Link>
      </div>
   <div className="heading">
-        <h4 id="baby">Mom & Baby Care</h4>
+        <h4 id="baby">Furniture & Bedding</h4>
 
         <div className="sort-info">
           <h4 id="sort">Sort By</h4>
