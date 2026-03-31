@@ -1,0 +1,125 @@
+.login-container{
+    background-color: #ffb2e6;
+    height: 650px;
+    width: 1000px;
+    border-radius: 10px;
+    position: relative;
+    
+    border: 1px solid black;
+    margin: auto;
+    
+}
+.login-img{
+    height: 490px;
+    width: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.login-box{
+    display: flex;
+    justify-content: space-evenly;
+    cursor: pointer;;
+}
+.login-box .login-form{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    cursor: pointer;
+  
+}
+
+.login-form label{
+    font-weight: 600;
+}
+.login-form input{
+    border: none;
+    box-shadow: 0 0 2px grey;
+    padding: 10px;
+    border-radius: 10px;
+    width: 450px;
+}
+
+.forget{
+    text-align: right;
+    color: red;
+    font-weight: 600;
+}
+.log-in{
+    background-color: #ffd83b;
+    height: 45px;
+    width: 150px;
+    border: none;
+    box-shadow: 0 0 2px grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-weight: 600;
+    margin: auto    ;
+}
+#center{
+   text-align: center;
+   font-weight: 600;
+}
+.red{
+    color: red;
+    font-weight: 600;
+}
+.line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.line hr {
+  flex: 1;              /* 🔥 makes line expand */
+  border: none;
+  border-top: 2px solid black; /* visible line */
+}
+.google{
+    height: 45px;
+    width: 400px;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    gap: 40px;
+    background-color: white;
+    margin: auto;
+}
+.fb{
+    height: 45px;
+    width: 400px;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    gap: 20px;
+    background-color: white;
+    margin: auto;
+}
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.login-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5); /* dark background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}

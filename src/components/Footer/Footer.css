@@ -1,0 +1,30 @@
+footer{
+    background-color: #ffb2e6;
+    display: flex;
+    padding: 10px;
+    height: 250px;
+    justify-content: space-evenly;
+}
+.footer-logo{
+    height: 130px;
+    width: 130px;
+}
+.footer-1 ul{
+    list-style-type: none;
+    font-size: 15px;
+}
+.footer-2 ul{
+    list-style: none;
+    font-size: 15px; 
+    line-height: 2;
+}
+.footer-2 ul li strong{
+    font-weight: 800;
+    font-size: 18px;
+}
+.footer-2 .icons{
+    display: flex;
+    gap: 10px;
+    font-size: 25px;
+    
+}

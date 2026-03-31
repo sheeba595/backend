@@ -1,0 +1,164 @@
+.links{
+  margin-left: 50px;
+}
+.links .normal 
+{
+  color: black;
+  text-decoration: none;
+}
+.links .black {  
+  color: grey;
+  text-decoration: none;
+}
+
+.forum{
+    height: 45px;
+    width: 300px;
+    box-shadow: 0 0 2px grey;
+    border-radius: 10px;
+    display: flex;
+    border: none;
+    margin-left: 50px;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    background-color: #ffd83b;
+}
+.forums{
+    display: flex;
+    justify-content: space-evenly;
+}
+.forum-card {
+    position: relative; /* important so child absolute is relative to this */
+    width: 350px;
+    height: 300px;
+}
+
+.forum-card .forum-img {
+    width: 100%;
+    height:310px;
+    object-fit: cover;
+}
+
+.forum-card .forum-con {
+    position: absolute;  /* important for overlay */
+    top: 167px;              /* position at the top */
+    left: 0;
+    width: 100%;
+    height:143px;       /* optional: full overlay */
+    z-index: 999;        /* ensures it is on top */
+    color: white;        /* for contrast */
+  padding-left: 10px;
+    background: rgba(0,0,0,0.4); /* optional: semi-transparent background */
+   
+     
+ 
+}
+.forum-con p{
+      margin: 0;
+}
+.forum-con .join-forum{
+      height: 45px;
+    width: 100px;
+    box-shadow: 0 0 2px grey;
+    border-radius: 10px;
+    display: flex;
+    border: none;
+    margin-left: 50px;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    background-color: #ffd83b;  
+   position: absolute;
+   margin-left: 200px;
+
+}
+.blogs {
+    text-decoration: none;
+    color: black;
+    height: 45px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin-left: 40px;
+    box-shadow: 0 0 2px grey;
+    font-weight: 600;
+    background-color: #ffd83b;
+}
+
+.blog-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(1,1fr);
+    gap: 25px;
+    padding: 10px;
+ margin: 0;
+}
+.blog-img{
+    height: 250px;
+    width: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.blog-container .blog-box{
+    display: flex;
+    gap: 10px;
+    font-size: 18px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+}
+    
+.blog-container .blog-box h4{
+    font-size: 18px;
+    font-size: 20px;
+    font-weight: 600;
+    padding-top: 10px;
+}
+
+.read-more{
+    text-decoration: none;
+    color: black;
+    height: 45px;
+    width: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin-left: 40px;
+    box-shadow: 0 0 2px grey;
+    font-weight: 600;
+    background-color: #ffd83b;
+}   
+.blog-container .blog-box p{
+    font-size: 15px;
+}
+
+/* Make content stack vertically */
+.blog-container .blog-box .blog-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px; /* space between h4, p, and button */
+}
+
+/* Align button at the bottom */
+.blog-container .blog-box .read-more {
+    margin-top: auto;  /* pushes button to bottom of flex column */
+    text-decoration: none;
+    color: black;
+    height: 45px;
+    width: 250px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: 0 0 2px grey;
+    font-weight: 600;
+    background-color: #ffd83b;
+}
+
+ 

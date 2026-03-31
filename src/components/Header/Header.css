@@ -1,0 +1,1023 @@
+  /* animation yellow */
+
+  .animation-yellow {
+    
+    height: 65px;
+    width: 100%;
+    background-color: #ffd83b;
+
+    position: relative;
+    overflow: hidden;
+  }
+.index-nav ul li a.active-link {
+  color: #f02c2c !important; /* use !important if necessary */
+  font-weight: bold;
+}
+
+  .text {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    font-weight: 600;
+    text-align: center;
+    left: 0;
+    transform: translateY(-50%);
+    opacity: 0;
+  }
+.mega-btn a{
+  text-decoration: none;
+  color: black;
+}
+
+  .text1 {
+    animation: fadeText 6s infinite;
+  }
+
+  .text2 {
+    animation: fadeText 6s infinite;
+    animation-delay: 3s;
+  }
+
+
+  @keyframes fadeText {
+    0%   { opacity: 0; }
+    10%  { opacity: 1; }
+    40%  { opacity: 1; }
+    50%  { opacity: 0; }
+    100% { opacity: 0; }
+  }
+
+  /* index-header */
+  .img-logo{
+      height: 130px;
+      width: 130px;
+      border-radius: 50%;
+  }
+  .index-header{
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+  }
+  .index-search{
+      display: flex;
+      width: 250px;
+      font-size: 18px;
+      border-radius: 10px;
+      border:1px solid black;
+      padding: 10px;
+      justify-content:space-around;
+      align-items: center;
+      height: 40px;
+  }
+  .index-search input{
+  border: none;
+  outline: none;
+
+  }
+
+  .index-nav ul{
+      display: flex;
+     gap: 20px;
+      list-style-type: none;
+      font-size: 18px;
+      align-items: center;
+      margin-left: 100px;
+      
+  }
+.account {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 40px;
+  width: 100px;   /* 🔥 fixes height so no shift */
+}
+
+.account-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.dropdown {
+  position: absolute;
+  top: 200%;
+  left: -10%;
+  transform: translateX(-50%);  /* 🔥 centers it */
+
+  margin-top: 5px;
+
+  background: white;
+  width: 150px;
+  border-radius: 8px;
+  padding: 5px 0;
+
+  box-shadow: 0 0px 10px grey;
+  z-index: 1000;
+}
+
+/* 🔥 Style links directly */
+.dropdown .d {
+  display: block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+/* Hover effect */
+.dropdown .d:hover {
+  background-color: #f5f5f5;
+}
+
+  .index-nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .index-mic-container {
+    position: relative;
+    display: inline-block;
+  }
+
+  /* Mic icon */
+  .index-mic {
+    font-size: 20px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 50%;
+    transition: 0.3s;
+  }
+
+  /* Gradient when active */
+  .index-mic.active {
+    background: linear-gradient(45deg, #ff6a00, #ff00cc);
+    color: white;
+  }
+
+  /* Ask box */
+  .ask-box {
+    position: absolute;
+    top: 0px;
+    left: 50px;
+    width: 130px;
+    font-size: 18px;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    animation: fadeIn 0.3s ease;
+  }
+
+  /* Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .mega-container {
+    position: relative;
+    z-index: 999;
+    
+  }
+  .mega-header {
+    display: flex;
+    background-color: #ffb2e6;
+    align-items: center;
+    font-size: 16px;
+    justify-content: space-between;
+  }
+  /* Button */
+  .mega-btn {
+    
+    padding: 10px 15px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+
+  /* Columns */
+  .mega-col h4 {
+    font-weight: bold;
+    margin-bottom: 10px;
+    
+  }
+
+  .mega-col p {
+    margin: 6px 0;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  /* Hover effect */
+  .mega-col p:hover {
+    color: #ff6a00;
+  }
+
+
+
+  .mega-menu {
+    position: absolute;
+    top: 100%;        /* appear below header buttons */
+    left: 0;
+    width: 100%;
+
+    background: white;
+    z-index: 999;     /* VERY IMPORTANT */
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .mega-menu.baby {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .mega-menu.mom {
+    grid-template-columns: repeat(5, 1fr);
+  }
+.mega-menu.bed {
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  width: 100%;
+  left: 0;
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+  
+  /* animation yellow */
+
+  .animation-yellow {
+    
+    height: 65px;
+    width: 100%;
+    background-color: #ffd83b;
+
+    position: relative;
+    overflow: hidden;
+  }
+.index-nav ul li a.active-link {
+  color: #f02c2c !important; /* use !important if necessary */
+  font-weight: bold;
+}
+
+  .text {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    font-weight: 600;
+    text-align: center;
+    left: 0;
+    transform: translateY(-50%);
+    opacity: 0;
+  }
+.mega-btn a{
+  text-decoration: none;
+  color: black;
+}
+
+  .text1 {
+    animation: fadeText 6s infinite;
+  }
+
+  .text2 {
+    animation: fadeText 6s infinite;
+    animation-delay: 3s;
+  }
+
+
+  @keyframes fadeText {
+    0%   { opacity: 0; }
+    10%  { opacity: 1; }
+    40%  { opacity: 1; }
+    50%  { opacity: 0; }
+    100% { opacity: 0; }
+  }
+
+  /* index-header */
+  .img-logo{
+      height: 130px;
+      width: 130px;
+      border-radius: 50%;
+  }
+  .index-header{
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+  }
+  .index-search{
+      display: flex;
+      width: 250px;
+      font-size: 18px;
+      border-radius: 10px;
+      border:1px solid black;
+      padding: 10px;
+      justify-content:space-around;
+      align-items: center;
+      height: 40px;
+  }
+  .index-search input{
+  border: none;
+  outline: none;
+
+  }
+
+  .index-nav ul{
+      display: flex;
+     gap: 20px;
+      list-style-type: none;
+      font-size: 18px;
+      align-items: center;
+      margin-left: 100px;
+      
+  }
+.account {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 40px;
+  width: 100px;   /* 🔥 fixes height so no shift */
+}
+
+.account-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.dropdown {
+  position: absolute;
+  top: 200%;
+  left: -10%;
+  transform: translateX(-50%);  /* 🔥 centers it */
+
+  margin-top: 5px;
+
+  background: white;
+  width: 150px;
+  border-radius: 8px;
+  padding: 5px 0;
+
+  box-shadow: 0 0px 10px grey;
+  z-index: 1000;
+}
+
+/* 🔥 Style links directly */
+.dropdown .d {
+  display: block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+/* Hover effect */
+.dropdown .d:hover {
+  background-color: #f5f5f5;
+}
+
+  .index-nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .index-mic-container {
+    position: relative;
+    display: inline-block;
+  }
+
+  /* Mic icon */
+  .index-mic {
+    font-size: 20px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 50%;
+    transition: 0.3s;
+  }
+
+  /* Gradient when active */
+  .index-mic.active {
+    background: linear-gradient(45deg, #ff6a00, #ff00cc);
+    color: white;
+  }
+
+  /* Ask box */
+  .ask-box {
+    position: absolute;
+    top: 0px;
+    left: 50px;
+    width: 130px;
+    font-size: 18px;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    animation: fadeIn 0.3s ease;
+  }
+
+  /* Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .mega-container {
+    position: relative;
+    z-index: 999;
+    
+  }
+  .mega-header {
+    display: flex;
+    background-color: #ffb2e6;
+    align-items: center;
+    font-size: 16px;
+    justify-content: space-between;
+  }
+  /* Button */
+  .mega-btn {
+    
+    padding: 10px 15px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+
+  /* Columns */
+  .mega-col h4 {
+    font-weight: bold;
+    margin-bottom: 10px;
+    
+  }
+
+  .mega-col p {
+    margin: 6px 0;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  /* Hover effect */
+  .mega-col p:hover {
+    color: #ff6a00;
+  }
+
+
+
+  .mega-menu {
+    position: absolute;
+    top: 100%;        /* appear below header buttons */
+    left: 0;
+    width: 100%;
+
+    background: white;
+    z-index: 999;     /* VERY IMPORTANT */
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .mega-menu.baby {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .mega-menu.mom {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  /* animation yellow */
+
+  .animation-yellow {
+    
+    height: 65px;
+    width: 100%;
+    background-color: #ffd83b;
+
+    position: relative;
+    overflow: hidden;
+  }
+.index-nav ul li a.active-link {
+  color: #f02c2c !important; /* use !important if necessary */
+  font-weight: bold;
+}
+
+  .text {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    font-weight: 600;
+    text-align: center;
+    left: 0;
+    transform: translateY(-50%);
+    opacity: 0;
+  }
+.mega-btn a{
+  text-decoration: none;
+  color: black;
+}
+
+  .text1 {
+    animation: fadeText 6s infinite;
+  }
+
+  .text2 {
+    animation: fadeText 6s infinite;
+    animation-delay: 3s;
+  }
+
+
+  @keyframes fadeText {
+    0%   { opacity: 0; }
+    10%  { opacity: 1; }
+    40%  { opacity: 1; }
+    50%  { opacity: 0; }
+    100% { opacity: 0; }
+  }
+
+  /* index-header */
+  .img-logo{
+      height: 130px;
+      width: 130px;
+      border-radius: 50%;
+  }
+  .index-header{
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+  }
+  .index-search{
+      display: flex;
+      width: 250px;
+      font-size: 18px;
+      border-radius: 10px;
+      border:1px solid black;
+      padding: 10px;
+      justify-content:space-around;
+      align-items: center;
+      height: 40px;
+  }
+  .index-search input{
+  border: none;
+  outline: none;
+
+  }
+
+  .index-nav ul{
+      display: flex;
+     gap: 20px;
+      list-style-type: none;
+      font-size: 18px;
+      align-items: center;
+      margin-left: 100px;
+      
+  }
+.account {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 40px;
+  width: 100px;   /* 🔥 fixes height so no shift */
+}
+
+.account-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.dropdown {
+  position: absolute;
+  top: 200%;
+  left: -10%;
+  transform: translateX(-50%);  /* 🔥 centers it */
+
+  margin-top: 5px;
+
+  background: white;
+  width: 150px;
+  border-radius: 8px;
+  padding: 5px 0;
+
+  box-shadow: 0 0px 10px grey;
+  z-index: 1000;
+}
+
+/* 🔥 Style links directly */
+.dropdown .d {
+  display: block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+/* Hover effect */
+.dropdown .d:hover {
+  background-color: #f5f5f5;
+}
+
+  .index-nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .index-mic-container {
+    position: relative;
+    display: inline-block;
+  }
+
+  /* Mic icon */
+  .index-mic {
+    font-size: 20px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 50%;
+    transition: 0.3s;
+  }
+
+  /* Gradient when active */
+  .index-mic.active {
+    background: linear-gradient(45deg, #ff6a00, #ff00cc);
+    color: white;
+  }
+
+  /* Ask box */
+  .ask-box {
+    position: absolute;
+    top: 0px;
+    left: 50px;
+    width: 130px;
+    font-size: 18px;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    animation: fadeIn 0.3s ease;
+  }
+
+  /* Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .mega-container {
+    position: relative;
+    z-index: 999;
+    
+  }
+  .mega-header {
+    display: flex;
+    background-color: #ffb2e6;
+    align-items: center;
+    font-size: 16px;
+    justify-content: space-between;
+  }
+  /* Button */
+  .mega-btn {
+    
+    padding: 10px 15px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+
+  /* Columns */
+  .mega-col h4 {
+    font-weight: bold;
+    margin-bottom: 10px;
+    
+  }
+
+  .mega-col p {
+    margin: 6px 0;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  /* Hover effect */
+  .mega-col p:hover {
+    color: #ff6a00;
+  }
+
+
+
+  .mega-menu {
+    position: absolute;
+    top: 100%;        /* appear below header buttons */
+    left: 0;
+    width: 100%;
+
+    background: white;
+    z-index: 999;     /* VERY IMPORTANT */
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .mega-menu.baby {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .mega-menu.mom {
+    grid-template-columns: repeat(5, 1fr);
+  }
+.mega-menu.bed {
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  width: 100%;
+  left: 0;
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+  
+  /* animation yellow */
+
+  .animation-yellow {
+    
+    height: 65px;
+    width: 100%;
+    background-color: #ffd83b;
+
+    position: relative;
+    overflow: hidden;
+  }
+.index-nav ul li a.active-link {
+  color: #f02c2c !important; /* use !important if necessary */
+  font-weight: bold;
+}
+
+  .text {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    font-weight: 600;
+    text-align: center;
+    left: 0;
+    transform: translateY(-50%);
+    opacity: 0;
+  }
+.mega-btn a{
+  text-decoration: none;
+  color: black;
+}
+
+  .text1 {
+    animation: fadeText 6s infinite;
+  }
+
+  .text2 {
+    animation: fadeText 6s infinite;
+    animation-delay: 3s;
+  }
+
+
+  @keyframes fadeText {
+    0%   { opacity: 0; }
+    10%  { opacity: 1; }
+    40%  { opacity: 1; }
+    50%  { opacity: 0; }
+    100% { opacity: 0; }
+  }
+
+  /* index-header */
+  .img-logo{
+      height: 130px;
+      width: 130px;
+      border-radius: 50%;
+  }
+  .index-header{
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+  }
+  .index-search{
+      display: flex;
+      width: 250px;
+      font-size: 18px;
+      border-radius: 10px;
+      border:1px solid black;
+      padding: 10px;
+      justify-content:space-around;
+      align-items: center;
+      height: 40px;
+  }
+  .index-search input{
+  border: none;
+  outline: none;
+
+  }
+
+  .index-nav ul{
+      display: flex;
+     gap: 20px;
+      list-style-type: none;
+      font-size: 18px;
+      align-items: center;
+      margin-left: 100px;
+      
+  }
+.account {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 40px;
+  width: 100px;   /* 🔥 fixes height so no shift */
+}
+
+.account-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.dropdown {
+  position: absolute;
+  top: 200%;
+  left: -10%;
+  transform: translateX(-50%);  /* 🔥 centers it */
+
+  margin-top: 5px;
+
+  background: white;
+  width: 150px;
+  border-radius: 8px;
+  padding: 5px 0;
+
+  box-shadow: 0 0px 10px grey;
+  z-index: 1000;
+}
+
+/* 🔥 Style links directly */
+.dropdown .d {
+  display: block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+/* Hover effect */
+.dropdown .d:hover {
+  background-color: #f5f5f5;
+}
+
+  .index-nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .index-mic-container {
+    position: relative;
+    display: inline-block;
+  }
+
+  /* Mic icon */
+  .index-mic {
+    font-size: 20px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 50%;
+    transition: 0.3s;
+  }
+
+  /* Gradient when active */
+  .index-mic.active {
+    background: linear-gradient(45deg, #ff6a00, #ff00cc);
+    color: white;
+  }
+
+  /* Ask box */
+  .ask-box {
+    position: absolute;
+    top: 0px;
+    left: 50px;
+    width: 130px;
+    font-size: 18px;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    animation: fadeIn 0.3s ease;
+  }
+
+  /* Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .mega-container {
+    position: relative;
+    z-index: 999;
+    
+  }
+  .mega-header {
+    display: flex;
+    background-color: #ffb2e6;
+    align-items: center;
+    font-size: 16px;
+    justify-content: space-between;
+  }
+  /* Button */
+  .mega-btn {
+    
+    padding: 10px 15px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+
+  /* Columns */
+  .mega-col h4 {
+    font-weight: bold;
+    margin-bottom: 10px;
+    
+  }
+
+  .mega-col p {
+    margin: 6px 0;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  /* Hover effect */
+  .mega-col p:hover {
+    color: #ff6a00;
+  }
+
+
+
+  .mega-menu {
+    position: absolute;
+    top: 100%;        /* appear below header buttons */
+    left: 0;
+    width: 100%;
+    ;
+    margin: auto;
+
+    background: white;
+    z-index: 999;     /* VERY IMPORTANT */
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .mega-menu.baby {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .mega-menu.mom {
+    grid-template-columns: repeat(4, 1fr);
+  }
+.mega-menu.bed {
+    position: absolute;
+    top: 100%;        /* appear below header buttons */
+    
+    width: 100%;
+    ; 
+
+  
+    z-index: 999;     /* VERY IMPORTANT */
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+ 
+      padding-left: 180px;
+     
+  }

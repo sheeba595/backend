@@ -1,0 +1,248 @@
+.links{
+  margin-left: 50px;
+}
+.links .normal 
+{
+  color: black;
+  text-decoration: none;
+}
+.links .black {  
+  color: grey;
+  text-decoration: none;
+}
+.h-3{
+    font-size: 20px;
+   font-weight: 800;
+    margin-left: 50px;
+}
+
+.online-info{
+    display: flex;
+    gap: 20px;
+}
+
+.online-img{
+    height: 250px;
+    width: 300px;
+    object-fit: cover;
+
+}
+.online-box{
+    height: 500px;
+  
+
+
+}
+.online-classes{
+    display: flex;
+
+}
+
+/* Container hides overflow */
+.online-classes {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+}
+
+/* Moving track */
+.scroll-track {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+    animation: scrollLeft 15s linear infinite;
+}
+
+/* Individual cards */
+.online-box {
+    min-width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    height: 350px;
+    background: #fff;
+    text-align: center;
+}
+
+/* Image styling */
+.online-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Animation */
+@keyframes scrollLeft {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+.online-classes {
+    overflow: hidden;
+    width: 100%;
+}
+
+/* Track */
+.scroll-track {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+    animation: scroll 15s linear infinite;
+}
+
+/* Smooth infinite scroll */
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+.online-box .join{
+    background-color: #ffd83b;
+    height: 45px;
+    width: 100px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 2px grey;
+    display: flex;
+    font-weight: 600;
+    justify-content: center;
+    align-items: center;
+}
+.scroll-track:hover {
+    animation-play-state: paused;
+}
+
+.work-img{
+    height: 250px;
+    width: 377px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.workshop-box{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+.workshop{
+    height: 480px;
+    width: 380px;
+     
+    border-radius: 10px;
+    border: 2px solid black;
+}
+.workshop p{
+    margin: 0;
+    font-weight: 600;
+    line-height: 2;
+    padding-left: 20px;
+}
+
+.workshop .register{
+    background-color: #ffd83b;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 2px grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 45px;
+    width: 150px;
+    font-weight: 600;
+    margin: auto;
+}
+
+.free-sign{
+    background-color: #ffb2e6;
+    height: 200px;
+    width: 100%;
+    padding: 10px;
+    justify-content: space-evenly;
+    display: flex;
+}
+
+.free-img{
+    height: 150px;
+    width: 150px;
+    margin-top: 15px;
+    border-radius: 50%;
+}
+.free-con  .register{
+    background-color: #ffd83b;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 2px grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 45px;
+    width: 150px;
+    font-weight: 600;
+    margin: auto;
+}
+
+/* OVERLAY */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* BOX */
+.modal-box {
+  background: linear-gradient(135deg, #f8a5c2, #fbc2eb);
+  padding: 40px;
+  border-radius: 20px;
+  width: 500px;
+}
+
+/* INPUTS */
+.modal-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 20px;
+  border-radius: 8px;
+  border: 1px solid #000;
+}
+
+/* PASSWORD */
+.password-box {
+  position: relative;
+}
+
+/* BUTTONS */
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.back {
+  background: #f5c6a5;
+  padding: 10px 25px;
+  border-radius: 10px;
+}
+
+.submit {
+  background: #ffd54f;
+  padding: 10px 25px;
+  border-radius: 10px;
+}
+
+.forgot {
+  text-align: right;
+  color: white;
+  cursor: pointer;
+}

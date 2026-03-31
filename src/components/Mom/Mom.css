@@ -1,0 +1,206 @@
+.products-grid{
+  display: grid;
+  grid-template-columns: repeat(3,350px);
+  gap: 10px;
+  grid-template-rows: repeat(3,480px);
+}
+.product-card{
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+ 
+}
+.product-card .pro-img{
+  height: 200px;
+  width: 350px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+.product-card p{
+   margin: 0;
+  line-height: 1.5;
+}
+.product-card h3{
+  font-size: 18px;
+}
+
+.buy,.add-to-cart{
+  height: 40px;
+  width: 100px;;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffd83b;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 0 2px grey;
+  font-weight: 600;
+
+}
+.buttons{
+  display: flex;
+  gap: 20px;;
+}
+
+.add-to-cart{
+  width: 150px;
+}
+
+.heading #baby{
+  margin-left: 400px;
+  width: 600px;
+  border-bottom: 2px solid black;
+}
+
+.baby-fashion-container {
+  display: flex;
+  gap: 160px;;
+
+  font-weight: 500;
+  font-size: 18px;
+  width: 200px;
+  height: 1500px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.filter-container {
+flex-shrink: 0;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+ 
+
+}
+
+/* Title */
+.filter-container h5 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #f2f2f2;
+  padding-bottom: 8px;
+}
+
+/* Section headings */
+.filter-container p {
+  margin-top: 15px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Checkbox row */
+.filter-container input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #ffd83b; /* pink highlight */
+  cursor: pointer;
+}
+
+/* Label styling */
+.filter-container label {
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filter-container label:hover {
+  color: #ff4da6;
+}
+
+/* Spacing between items */
+.filter-container br {
+  margin-bottom: 6px;
+}
+
+/* Color circle icons */
+.filter-container .red { color: red; }
+.filter-container .blue { color: #007bff; }
+.filter-container .green { color: green; }
+.filter-container .yellow { color: #f1c40f; }
+.filter-container .brown { color: brown; }
+.filter-container .pink { color: #ff69b4; }
+.filter-container .orange { color: orange; }
+.filter-container .violet { color: violet; }
+.filter-container .peach { color: #ffb07c; }
+.filter-container .multi {
+  background: linear-gradient(45deg, red, blue, green, yellow);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Optional scroll if content is long */
+.filter-container {
+ 
+  overflow-y: auto;
+}
+
+/* Custom scrollbar */
+.filter-container::-webkit-scrollbar {
+  width: 5px;
+}
+
+.filter-container::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.pagination {
+  display: flex;
+  gap: 5px;
+  justify-content: flex-end;
+  padding: 10px;
+  
+}
+.pagination button{
+  background-color: #ff69b4;
+  font-weight: 600;
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  
+}
+.heading{
+  display: flex;
+  justify-content: space-around;
+}
+.sort-info{
+  display: flex;
+  gap: 10px;
+}
+
+.new-arrivals select {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: #fff;
+  cursor: pointer;
+}
+.new-arrivals select option:checked {
+  background-color: #ff69b4;
+  color: white;
+}
+
+.scroll-box {
+  max-height: 150px;   /* control height */
+  overflow-y: auto;
+  padding-right: 5px;
+  margin-bottom: 10px;
+}
+.scroll-box::-webkit-scrollbar {
+  width: 5px;
+}
+
+.scroll-box::-webkit-scrollbar-thumb {
+  background: #ff69b4;
+  border-radius: 10px;
+}
+
+.scroll-box::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}

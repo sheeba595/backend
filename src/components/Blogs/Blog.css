@@ -1,0 +1,68 @@
+/* General page styles */
+
+
+h2.h-2 {
+    text-align: center;
+    font-size: 32px;
+    margin: 40px 0 20px 0;
+    color: black;
+}
+
+.h-4 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 30px 0 10px 0;
+    color: black;
+    padding-left: 20px;
+}
+
+.links{
+  margin-left: 50px;
+}
+.links .normal 
+{
+  color: black;
+  text-decoration: none;
+}
+.links .black {  
+  color: grey;
+  text-decoration: none;
+}
+ 
+/* Blog images */
+.blog-img {
+    display: block;
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    margin-left: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Paragraph styling */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 10px 30px 10px;
+    text-align: justify;
+}
+
+ 
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    h2.h-2 {
+        font-size: 28px;
+    }
+    h4 {
+        font-size: 20px;
+    }
+    p {
+        font-size: 15px;
+        margin: 0 5px 25px 5px;
+    }
+}
+
+.blog-contain{
+    margin: 0;
+}
